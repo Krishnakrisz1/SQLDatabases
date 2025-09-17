@@ -3,17 +3,17 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.14.36301.6
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{00D1A9C2-B5F0-4AF3-8072-F6C62B433612}") = "ems_basic", "..\ems_basic\ems_basic.sqlproj", "{3886916B-1605-4238-833D-292492029C31}"
+Project("{00D1A9C2-B5F0-4AF3-8072-F6C62B433612}") = "ems_basic", "D:\SQL DB'S\SQLDatabases\SQLdatabase\ems_basic\ems_basic.sqlproj", "{3886916B-1605-4238-833D-292492029C31}"
 EndProject
-Project("{00D1A9C2-B5F0-4AF3-8072-F6C62B433612}") = "ems_shared", "..\ems_shared\ems_shared.sqlproj", "{2226CFF0-0D9E-4AA3-B02C-A407EB5B9488}"
+Project("{00D1A9C2-B5F0-4AF3-8072-F6C62B433612}") = "ems_shared", "D:\SQL DB'S\SQLDatabases\SQLdatabase\ems_shared\ems_shared.sqlproj", "{2226CFF0-0D9E-4AA3-B02C-A407EB5B9488}"
 EndProject
-Project("{00D1A9C2-B5F0-4AF3-8072-F6C62B433612}") = "ems_advance", "..\ems_advance\ems_advance.sqlproj", "{D83443B0-9D97-4547-A63B-18359F9EE593}"
+Project("{00D1A9C2-B5F0-4AF3-8072-F6C62B433612}") = "ems_advance", "D:\SQL DB'S\SQLDatabases\SQLdatabase\ems_advance\ems_advance.sqlproj", "{D83443B0-9D97-4547-A63B-18359F9EE593}"
 EndProject
-Project("{00D1A9C2-B5F0-4AF3-8072-F6C62B433612}") = "ems_audit", "..\ems_audit\ems_audit.sqlproj", "{44BC76A6-B64B-4A8F-9B52-2173D4FF6157}"
+Project("{00D1A9C2-B5F0-4AF3-8072-F6C62B433612}") = "ems_audit", "D:\SQL DB'S\SQLDatabases\SQLdatabase\ems_audit\ems_audit.sqlproj", "{44BC76A6-B64B-4A8F-9B52-2173D4FF6157}"
 EndProject
-Project("{00D1A9C2-B5F0-4AF3-8072-F6C62B433612}") = "ems_gpio", "..\ems_gpio\ems_gpio.sqlproj", "{3306FD32-D6B0-49B7-AC83-C2B642126B61}"
+Project("{00D1A9C2-B5F0-4AF3-8072-F6C62B433612}") = "ems_gpio", "D:\SQL DB'S\SQLDatabases\SQLdatabase\ems_gpio\ems_gpio.sqlproj", "{3306FD32-D6B0-49B7-AC83-C2B642126B61}"
 EndProject
-Project("{00D1A9C2-B5F0-4AF3-8072-F6C62B433612}") = "ems_ip_alive_status", "..\ems_ip_alive_status\ems_ip_alive_status.sqlproj", "{A9AA7A3F-EFDC-4F69-A5FE-671582EE40E2}"
+Project("{00D1A9C2-B5F0-4AF3-8072-F6C62B433612}") = "ems_ip_alive_status", "D:\SQL DB'S\SQLDatabases\SQLdatabase\ems_ip_alive_status\ems_ip_alive_status.sqlproj", "{A9AA7A3F-EFDC-4F69-A5FE-671582EE40E2}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution

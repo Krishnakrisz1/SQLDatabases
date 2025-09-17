@@ -1,0 +1,25 @@
+﻿CREATE TABLE [mas].[site_cabin_info] (
+    [s_no]             INT           IDENTITY (1, 1) NOT NULL,
+    [cabin_name]       VARCHAR (100) NULL,
+    [cabin_id]         INT           NULL,
+    [site_id]          INT           NOT NULL,
+    [site_code]        VARCHAR (15)  NULL,
+    [min_temp]         INT           NULL,
+    [max_temp]         INT           NULL,
+    [aircon_count]     INT           NULL,
+    [aircon_control]   VARCHAR (50)  NULL,
+    [aircon_mode]      VARCHAR (15)  NULL,
+    [autocontrol]      BIT           NULL,
+    [is_updated]       BIT           NULL,
+    [is_deleted]       INT           NULL,
+    [created_date]     DATETIME      NULL,
+    [created_by]       INT           NULL,
+    [updated_by]       INT           NULL,
+    [updated_date]     DATETIME      NULL,
+    [cyclic_optional]  BIT           NULL,
+    [edge_control]     BIT           NULL,
+    [aircon_updated]   DATETIME      NULL,
+    [gpio_live_status] BIT           NULL,
+    CONSTRAINT [PK_cabin_config_sno] PRIMARY KEY CLUSTERED ([s_no] ASC)
+);
+

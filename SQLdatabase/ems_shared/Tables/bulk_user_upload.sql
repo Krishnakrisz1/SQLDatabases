@@ -1,0 +1,27 @@
+﻿CREATE TABLE [mas].[bulk_user_upload] (
+    [S_No]                   INT            IDENTITY (1, 1) NOT NULL,
+    [Upl_Unique_Id]          VARCHAR (54)   NULL,
+    [EmailID]                NVARCHAR (256) NULL,
+    [Firstname]              NVARCHAR (256) NULL,
+    [Lastname]               NVARCHAR (256) NULL,
+    [Role]                   NVARCHAR (256) NULL,
+    [ref_role_id]            INT            NULL,
+    [Site_Code]              NVARCHAR (256) NULL,
+    [site_id]                INT            NULL,
+    [Sites]                  NVARCHAR (MAX) NULL,
+    [multi_site_id]          NVARCHAR (MAX) NULL,
+    [Gender]                 NVARCHAR (256) NULL,
+    [ref_gender]             CHAR (1)       NULL,
+    [DateOfBirth]            NVARCHAR (256) NULL,
+    [Mobile_No]              NVARCHAR (256) NULL,
+    [Session_Start_Datetime] NVARCHAR (256) NULL,
+    [Session_End_Datetime]   NVARCHAR (256) NULL,
+    [Temporary_Password]     NVARCHAR (256) NULL,
+    [Device_ID]              INT            NULL,
+    [ValidateMessage]        NVARCHAR (MAX) NULL,
+    [IsStatus]               INT            NULL,
+    [IsActive]               INT            NULL,
+    [UploadDatetime]         DATETIME       NULL,
+    [UploadBy]               INT            NULL
+);
+

@@ -1,0 +1,261 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <Name>ems_shared</Name>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectVersion>4.1</ProjectVersion>
+    <ProjectGuid>{2226cff0-0d9e-4aa3-b02c-a407eb5b9488}</ProjectGuid>
+    <DSP>Microsoft.Data.Tools.Schema.Sql.Sql160DatabaseSchemaProvider</DSP>
+    <OutputType>Database</OutputType>
+    <RootPath>
+    </RootPath>
+    <RootNamespace>ems_shared</RootNamespace>
+    <AssemblyName>ems_shared</AssemblyName>
+    <ModelCollation>1033,CI</ModelCollation>
+    <DefaultFileStructure>BySchemaType</DefaultFileStructure>
+    <DeployToDatabase>True</DeployToDatabase>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <TargetLanguage>CS</TargetLanguage>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <SqlServerVerification>False</SqlServerVerification>
+    <IncludeCompositeObjects>True</IncludeCompositeObjects>
+    <TargetDatabaseSet>True</TargetDatabaseSet>
+    <DefaultCollation>Latin1_General_CI_AI</DefaultCollation>
+    <DefaultFilegroup>PRIMARY</DefaultFilegroup>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <OutputPath>bin\Release\</OutputPath>
+    <BuildScriptName>$(MSBuildProjectName).sql</BuildScriptName>
+    <TreatWarningsAsErrors>False</TreatWarningsAsErrors>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <OutputPath>bin\Debug\</OutputPath>
+    <BuildScriptName>$(MSBuildProjectName).sql</BuildScriptName>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">11.0</VisualStudioVersion>
+    <!-- Default to the v11.0 targets path if the targets file for the current VS version is not found -->
+    <SSDTExists Condition="Exists('$(MSBuildExtensionsPath)\Microsoft\VisualStudio\v$(VisualStudioVersion)\SSDT\Microsoft.Data.Tools.Schema.SqlTasks.targets')">True</SSDTExists>
+    <VisualStudioVersion Condition="'$(SSDTExists)' == ''">11.0</VisualStudioVersion>
+  </PropertyGroup>
+  <Import Condition="'$(SQLDBExtensionsRefPath)' != ''" Project="$(SQLDBExtensionsRefPath)\Microsoft.Data.Tools.Schema.SqlTasks.targets" />
+  <Import Condition="'$(SQLDBExtensionsRefPath)' == ''" Project="$(MSBuildExtensionsPath)\Microsoft\VisualStudio\v$(VisualStudioVersion)\SSDT\Microsoft.Data.Tools.Schema.SqlTasks.targets" />
+  <ItemGroup>
+    <Folder Include="Properties" />
+    <Folder Include="Tables\" />
+    <Folder Include="Security\" />
+    <Folder Include="Functions\" />
+    <Folder Include="Stored Procedures\" />
+    <Folder Include="User Defined Types\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Build Include="Tables\site_aircon_map_info.sql" />
+    <Build Include="Tables\bulk_site_upload.sql" />
+    <Build Include="Tables\clients.sql" />
+    <Build Include="Tables\site_device_type.sql" />
+    <Build Include="Tables\controller_ids.sql" />
+    <Build Include="Tables\security_device_mapping.sql" />
+    <Build Include="Tables\tblHealthStatusBattry.sql" />
+    <Build Include="Tables\site_device_health_status.sql" />
+    <Build Include="Tables\your_table_name.sql" />
+    <Build Include="Tables\security_device_log.sql" />
+    <Build Include="Tables\site_aircon_map_history_info.sql" />
+    <Build Include="Tables\site_IPcameras_info.sql" />
+    <Build Include="Tables\site_cabin_type.sql" />
+    <Build Include="Tables\site_IPcameras_gridOrder.sql" />
+    <Build Include="Tables\site_device_mapping.sql" />
+    <Build Include="Tables\bk_15_03_2023_module_columns_info.sql" />
+    <Build Include="Tables\device_actionstatus.sql" />
+    <Build Include="Tables\alert_severity.sql" />
+    <Build Include="Tables\asset_type.sql" />
+    <Build Include="Tables\site_cabin_mapping.sql" />
+    <Build Include="Tables\child_menu_info.sql" />
+    <Build Include="Tables\cluster_info.sql" />
+    <Build Include="Tables\site_element_control_scheduler.sql" />
+    <Build Include="Tables\bulk_user_upload.sql" />
+    <Build Include="Tables\country_time_zone_info.sql" />
+    <Build Include="Tables\company_info.sql" />
+    <Build Include="Tables\dg_type.sql" />
+    <Build Include="Tables\operate_mode_type.sql" />
+    <Build Include="Tables\upload_file_info.sql" />
+    <Build Include="Tables\battery_type.sql" />
+    <Build Include="Tables\functional_group.sql" />
+    <Build Include="Tables\site_element_controller_type.sql" />
+    <Build Include="Tables\rectifier_type.sql" />
+    <Build Include="Tables\functional_sub_group.sql" />
+    <Build Include="Tables\site_fuel_tank_type.sql" />
+    <Build Include="Tables\gateway_info.sql" />
+    <Build Include="Tables\gateway_type.sql" />
+    <Build Include="Tables\tblDeletetableSite.sql" />
+    <Build Include="Tables\site_element_control_operate_mode.sql" />
+    <Build Include="Tables\site_fuel_tank_measurement_info.sql" />
+    <Build Include="Tables\site_controller_type.sql" />
+    <Build Include="Tables\grid_panel_type.sql" />
+    <Build Include="Tables\grid_phase_type.sql" />
+    <Build Include="Tables\site_controller_mapping.sql" />
+    <Build Include="Tables\group_site_map_info.sql" />
+    <Build Include="Tables\group_user_map_info.sql" />
+    <Build Include="Tables\site_cabin_battery_info.sql" />
+    <Build Include="Tables\header_menu_info.sql" />
+    <Build Include="Tables\menu_previleges.sql" />
+    <Build Include="Tables\user_menu_previleges.sql" />
+    <Build Include="Tables\site_controller_info.sql" />
+    <Build Include="Tables\module_columns_info.sql" />
+    <Build Include="Tables\module_info.sql" />
+    <Build Include="Tables\module_type.sql" />
+    <Build Include="Tables\operate_mode.sql" />
+    <Build Include="Tables\region_info.sql" />
+    <Build Include="Tables\site_info.sql" />
+    <Build Include="Tables\sensor_info.sql" />
+    <Build Include="Tables\sensor_type.sql" />
+    <Build Include="Tables\site_asset_info.sql" />
+    <Build Include="Tables\site_element_controller_info.sql" />
+    <Build Include="Tables\site_cotrol_map_info.sql" />
+    <Build Include="Tables\site_mode.sql" />
+    <Build Include="Tables\site_sensor_map_info.sql" />
+    <Build Include="Tables\site_type.sql" />
+    <Build Include="Tables\user_info.sql" />
+    <Build Include="Tables\user_role.sql" />
+    <Build Include="Tables\zone_info.sql" />
+    <Build Include="Tables\alert_info.sql" />
+    <Build Include="Tables\aircon_info.sql" />
+    <Build Include="Security\QARead.sql" />
+    <Build Include="Security\ems_appuser.sql" />
+    <Build Include="Security\ems_login.sql" />
+    <Build Include="Security\RoleMemberships.sql" />
+    <Build Include="Functions\fn_StdToUtcDatetime.sql" />
+    <Build Include="Functions\fn_UtcToStdDatetime.sql" />
+    <Build Include="Functions\fn_Get_Controller_ID.sql" />
+    <Build Include="Functions\fn_Get_Gateway_ID.sql" />
+    <Build Include="Stored Procedures\usp_get_max_region_zone_cluster_code.sql" />
+    <Build Include="Stored Procedures\usp_mst_aircon_config_list.sql" />
+    <Build Include="Stored Procedures\FetchUserColumns.sql" />
+    <Build Include="Stored Procedures\FetchUserInfoColumns.sql" />
+    <Build Include="Stored Procedures\GetAvailableRoles.sql" />
+    <Build Include="Stored Procedures\UpdateMenuPrivilege.sql" />
+    <Build Include="Stored Procedures\usp_get_max_alert_code.sql" />
+    <Build Include="Stored Procedures\GetPage.sql" />
+    <Build Include="Stored Procedures\usp_get_sitedetails_user.sql" />
+    <Build Include="Stored Procedures\uspUpdateSite.sql" />
+    <Build Include="Stored Procedures\sp_insert_update_site_controller_info.sql" />
+    <Build Include="Stored Procedures\usp_mst_site_get_IPcam_gridOrder.sql" />
+    <Build Include="Stored Procedures\usp_edit_site_details.sql" />
+    <Build Include="Stored Procedures\sp_insert_update_site.sql" />
+    <Build Include="Stored Procedures\usp_alert_info_upt_dlt_opt.sql" />
+    <Build Include="Stored Procedures\usp_get_site_controller_deviceip.sql" />
+    <Build Include="Stored Procedures\usp_bulk_site_import_master_data.sql" />
+    <Build Include="Stored Procedures\usp_bulk_site_import_validate.sql" />
+    <Build Include="Stored Procedures\usp_bulk_user_import_master_data.sql" />
+    <Build Include="Stored Procedures\usp_bulk_user_import_validate.sql" />
+    <Build Include="Stored Procedures\usp_device_health_status_cred_opt.sql" />
+    <Build Include="Stored Procedures\usp_get_company_details.sql" />
+    <Build Include="Stored Procedures\usp_get_site_battery_type.sql" />
+    <Build Include="Stored Procedures\usp_get_company_list.sql" />
+    <Build Include="Stored Procedures\usp_get_device_health_status.sql" />
+    <Build Include="Stored Procedures\usp_get_element_monitoring_dtls.sql" />
+    <Build Include="Stored Procedures\usp_get_mst_user_list.sql" />
+    <Build Include="Stored Procedures\usp_get_region_master_list.sql" />
+    <Build Include="Stored Procedures\usp_get_role_menu_list.sql" />
+    <Build Include="Stored Procedures\usp_get_role_page_permission.sql" />
+    <Build Include="Stored Procedures\usp_get_alert_filter_list.sql" />
+    <Build Include="Stored Procedures\usp_get_site_connected.sql" />
+    <Build Include="Stored Procedures\usp_get_site_controller_list.sql" />
+    <Build Include="Stored Procedures\usp_get_site_health_status_list.sql" />
+    <Build Include="Stored Procedures\usp_get_site_power_source_status.sql" />
+    <Build Include="Stored Procedures\usp_upsert_security_device_mapping.sql" />
+    <Build Include="Stored Procedures\usp_get_site_health_status_list_BACKUP.sql" />
+    <Build Include="Stored Procedures\usp_get_site_rectifier_controller_list.sql" />
+    <Build Include="Stored Procedures\usp_select_userprioritysitedetails_BACKUP.sql" />
+    <Build Include="Stored Procedures\usp_get_SphereE Health Status.sql" />
+    <Build Include="Stored Procedures\usp_get_trans_site_alert_count.sql" />
+    <Build Include="Stored Procedures\usp_get_user_list.sql" />
+    <Build Include="Stored Procedures\usp_get_user_page_permission.sql" />
+    <Build Include="Stored Procedures\usp_get_user_site_access_details.sql" />
+    <Build Include="Stored Procedures\usp_get_user_site_access_permission_list.sql" />
+    <Build Include="Stored Procedures\usp_get_user_site_element_controller_action.sql" />
+    <Build Include="Stored Procedures\usp_get_user_site_health_and_source_status.sql" />
+    <Build Include="Stored Procedures\usp_mst_aircon_auto_manual_update.sql" />
+    <Build Include="Stored Procedures\usp_get_user_temp_pwd.sql" />
+    <Build Include="Stored Procedures\usp_get_userdetails.sql" />
+    <Build Include="Stored Procedures\usp_get-mst_site_info_list.sql" />
+    <Build Include="Stored Procedures\usp_get-mst_user_role_list.sql" />
+    <Build Include="Stored Procedures\USP_GetUserMasterData.sql" />
+    <Build Include="Stored Procedures\usp_insert_update_dlt_sitemaster.sql" />
+    <Build Include="Stored Procedures\usp_insert_update_region.sql" />
+    <Build Include="Stored Procedures\usp_menu_previlege.sql" />
+    <Build Include="Stored Procedures\usp_mst_site_Device_dropdown_load.sql" />
+    <Build Include="Stored Procedures\usp_mst_site_dropdown_list.sql" />
+    <Build Include="Stored Procedures\usp_mst_site_dropdown_load.sql" />
+    <Build Include="Stored Procedures\usp_role_info_cred_opt.sql" />
+    <Build Include="Stored Procedures\usp_role_toggle_Status.sql" />
+    <Build Include="Stored Procedures\usp_mst_site_set_IPcam_gridOrder.sql" />
+    <Build Include="Stored Procedures\usp_select_ElementMonitoringdetails.sql" />
+    <Build Include="Stored Procedures\usp_mst_alert_Device_dropdown_load.sql" />
+    <Build Include="Stored Procedures\usp_select_Site_asset_info_details.sql" />
+    <Build Include="Stored Procedures\usp_get_site_fuel_capacity.sql" />
+    <Build Include="Stored Procedures\usp_select_Sitealertsdetails.sql" />
+    <Build Include="Stored Procedures\usp_get_user_battrey_health_and_source_status.sql" />
+    <Build Include="Stored Procedures\usp_select_Sitedetails.sql" />
+    <Build Include="Stored Procedures\usp_select_userprioritysitedetails.sql" />
+    <Build Include="Stored Procedures\usp_get_role_user_list.sql" />
+    <Build Include="Stored Procedures\site_connection_alarm.sql" />
+    <Build Include="Stored Procedures\usp_site_device_mapping_cred_opt.sql" />
+    <Build Include="Stored Procedures\usp_update_element_control.sql" />
+    <Build Include="Stored Procedures\usp_mst_site_alert_close.sql" />
+    <Build Include="Stored Procedures\usp_user_info_cred_opt.sql" />
+    <Build Include="Stored Procedures\usp_validate_device.sql" />
+    <Build Include="Stored Procedures\usp_verify_user_validation.sql" />
+    <Build Include="Stored Procedures\usp_mst_site_IPcam_data.sql" />
+    <Build Include="Stored Procedures\GetAvailableRole.sql" />
+    <Build Include="Stored Procedures\usp_get_calculate_site_efficency.sql" />
+    <Build Include="Stored Procedures\usp_dark_theme_updt.sql" />
+    <Build Include="Stored Procedures\usp_get_element_controller_info.sql" />
+    <Build Include="Stored Procedures\usp_site_element_control_auto_schedule.sql" />
+    <Build Include="Stored Procedures\usp_call_job_schedulers.sql" />
+    <Build Include="Stored Procedures\usp_get_element_onoff_request.sql" />
+    <Build Include="Stored Procedures\usp_get_io_element_controller_info.sql" />
+    <Build Include="Stored Procedures\usp_mst_rectifer_battery_config_list.sql" />
+    <Build Include="Stored Procedures\usp_get_test.sql" />
+    <Build Include="Stored Procedures\SelectAllCustomers.sql" />
+    <Build Include="Stored Procedures\SelectAllCustomer.sql" />
+    <Build Include="Stored Procedures\get_zone_info.sql" />
+    <Build Include="Stored Procedures\usp_get_topology_report.sql" />
+    <Build Include="Stored Procedures\YourStoredProcedureName.sql" />
+    <Build Include="Stored Procedures\usp_combined_element_info_and_topology_report.sql" />
+    <Build Include="Stored Procedures\sitestatus.sql" />
+    <Build Include="Stored Procedures\sitestatus1.sql" />
+    <Build Include="Stored Procedures\allsitestatus.sql" />
+    <Build Include="Stored Procedures\usp_get_co2_calcultion_data.sql" />
+    <Build Include="Stored Procedures\usp_company_info_cred_opt.sql" />
+    <Build Include="User Defined Types\typ_bulk_site_uploadBKP.sql" />
+    <Build Include="User Defined Types\typ_bulk_user_upload_bkp.sql" />
+    <Build Include="User Defined Types\typ_device_health_status.sql" />
+    <Build Include="User Defined Types\typ_aircon_map_config.sql" />
+    <Build Include="User Defined Types\typ_menu_access_privilege.sql" />
+    <Build Include="User Defined Types\typ_aircon_bulk_site.sql" />
+    <Build Include="User Defined Types\typ_cam_data_info.sql" />
+    <Build Include="User Defined Types\typ_cam_gridOrder_info.sql" />
+    <Build Include="User Defined Types\typ_aircon_map_info.sql" />
+    <Build Include="User Defined Types\typ_aircon_cabin_config.sql" />
+    <Build Include="User Defined Types\typ_bulk_user_upload.sql" />
+    <Build Include="User Defined Types\typ_bulk_site_upload.sql" />
+    <Build Include="Security\exi_mas.sql" />
+    <Build Include="Security\mas.sql" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,152 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <Name>ems_basic</Name>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectVersion>4.1</ProjectVersion>
+    <ProjectGuid>{3886916b-1605-4238-833d-292492029c31}</ProjectGuid>
+    <DSP>Microsoft.Data.Tools.Schema.Sql.Sql160DatabaseSchemaProvider</DSP>
+    <OutputType>Database</OutputType>
+    <RootPath>
+    </RootPath>
+    <RootNamespace>ems_basic</RootNamespace>
+    <AssemblyName>ems_basic</AssemblyName>
+    <ModelCollation>1033,CI</ModelCollation>
+    <DefaultFileStructure>BySchemaType</DefaultFileStructure>
+    <DeployToDatabase>True</DeployToDatabase>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <TargetLanguage>CS</TargetLanguage>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <SqlServerVerification>False</SqlServerVerification>
+    <IncludeCompositeObjects>True</IncludeCompositeObjects>
+    <TargetDatabaseSet>True</TargetDatabaseSet>
+    <DefaultCollation>Latin1_General_CI_AI</DefaultCollation>
+    <DefaultFilegroup>PRIMARY</DefaultFilegroup>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <OutputPath>bin\Release\</OutputPath>
+    <BuildScriptName>$(MSBuildProjectName).sql</BuildScriptName>
+    <TreatWarningsAsErrors>False</TreatWarningsAsErrors>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <OutputPath>bin\Debug\</OutputPath>
+    <BuildScriptName>$(MSBuildProjectName).sql</BuildScriptName>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">11.0</VisualStudioVersion>
+    <!-- Default to the v11.0 targets path if the targets file for the current VS version is not found -->
+    <SSDTExists Condition="Exists('$(MSBuildExtensionsPath)\Microsoft\VisualStudio\v$(VisualStudioVersion)\SSDT\Microsoft.Data.Tools.Schema.SqlTasks.targets')">True</SSDTExists>
+    <VisualStudioVersion Condition="'$(SSDTExists)' == ''">11.0</VisualStudioVersion>
+  </PropertyGroup>
+  <Import Condition="'$(SQLDBExtensionsRefPath)' != ''" Project="$(SQLDBExtensionsRefPath)\Microsoft.Data.Tools.Schema.SqlTasks.targets" />
+  <Import Condition="'$(SQLDBExtensionsRefPath)' == ''" Project="$(MSBuildExtensionsPath)\Microsoft\VisualStudio\v$(VisualStudioVersion)\SSDT\Microsoft.Data.Tools.Schema.SqlTasks.targets" />
+  <ItemGroup>
+    <Folder Include="Properties" />
+    <Folder Include="Tables\" />
+    <Folder Include="Security\" />
+    <Folder Include="Stored Procedures\" />
+    <Folder Include="User Defined Types\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Build Include="Tables\battery_status.sql" />
+    <Build Include="Tables\battery_type.sql" />
+    <Build Include="Tables\grid_phase_type.sql" />
+    <Build Include="Tables\load_lvd_status.sql" />
+    <Build Include="Tables\load_status.sql" />
+    <Build Include="Tables\rectifier_status.sql" />
+    <Build Include="Tables\rectifier_type.sql" />
+    <Build Include="Tables\system_status.sql" />
+    <Build Include="Tables\trap_severity.sql" />
+    <Build Include="Tables\trap_status.sql" />
+    <Build Include="Tables\exi_battery_entry_info.sql" />
+    <Build Include="Tables\exi_battery_info.sql" />
+    <Build Include="Tables\exi_dc_power_system.sql" />
+    <Build Include="Tables\exi_dg_info.sql" />
+    <Build Include="Tables\exi_environment_info.sql" />
+    <Build Include="Tables\exi_li_ion_info.sql" />
+    <Build Include="Tables\exi_load_entry_info.sql" />
+    <Build Include="Tables\exi_load_info.sql" />
+    <Build Include="Tables\exi_rectifier_entry_info.sql" />
+    <Build Include="Tables\exi_ps_input_info.sql" />
+    <Build Include="Tables\exi_li_ion_entry_info.sql" />
+    <Build Include="Tables\exi_rectifier_info.sql" />
+    <Build Include="Tables\exi_slave_unit_info.sql" />
+    <Build Include="Tables\exi_solar_entry_info.sql" />
+    <Build Include="Tables\exi_solar_info.sql" />
+    <Build Include="Tables\exi_statistics_info.sql" />
+    <Build Include="Tables\exi_sys_info.sql" />
+    <Build Include="Tables\exi_sys_traps_info.sql" />
+    <Build Include="Security\QARead.sql" />
+    <Build Include="Security\ems_appuser.sql" />
+    <Build Include="Security\ems_login.sql" />
+    <Build Include="Security\RoleMemberships.sql" />
+    <Build Include="Stored Procedures\usp_get_rectifier_report.sql" />
+    <Build Include="Stored Procedures\usp_get_rectifier_PowerSource_Info_line.sql" />
+    <Build Include="Stored Procedures\usp_get_rectifier_statistics_info_line.sql" />
+    <Build Include="Stored Procedures\usp_get_rectifier_system_Info_line.sql" />
+    <Build Include="Stored Procedures\GetAvailableSites.sql" />
+    <Build Include="Stored Procedures\GetAvailableSite.sql" />
+    <Build Include="Stored Procedures\GetAvailableSite1.sql" />
+    <Build Include="Stored Procedures\usp_select_site_wise_alarm_report.sql" />
+    <Build Include="Stored Procedures\usp_select_site_wise_alarm_history.sql" />
+    <Build Include="Stored Procedures\sp_insert_exi_battery_info.sql" />
+    <Build Include="Stored Procedures\sp_insert_exi_dc_power_system.sql" />
+    <Build Include="Stored Procedures\sp_insert_exi_dg_info.sql" />
+    <Build Include="Stored Procedures\sp_insert_exi_environment_info.sql" />
+    <Build Include="Stored Procedures\sp_insert_exi_LiIon_info.sql" />
+    <Build Include="Stored Procedures\sp_insert_exi_Load_info.sql" />
+    <Build Include="Stored Procedures\sp_insert_exi_power_source_input_info.sql" />
+    <Build Include="Stored Procedures\sp_insert_exi_rectifier_info.sql" />
+    <Build Include="Stored Procedures\sp_insert_exi_slave_unit_info.sql" />
+    <Build Include="Stored Procedures\sp_insert_exi_solar_info.sql" />
+    <Build Include="Stored Procedures\sp_insert_exi_statistics_info.sql" />
+    <Build Include="Stored Procedures\sp_insert_exi_system_info.sql" />
+    <Build Include="Stored Procedures\sp_insert_update_exi_sys_trap_info.sql" />
+    <Build Include="Stored Procedures\sp_select_all_exi_system_traps_by_site.sql" />
+    <Build Include="Stored Procedures\sp_select_all_exi_system_traps_info.sql" />
+    <Build Include="Stored Procedures\usp_get_rectifier_li_ion_data.sql" />
+    <Build Include="Stored Procedures\sp_select_exi_battery_health_info.sql" />
+    <Build Include="Stored Procedures\sp_select_exi_battery_info_by_controller.sql" />
+    <Build Include="Stored Procedures\sp_select_exi_rectifer_info_by_controller.sql" />
+    <Build Include="Stored Procedures\usp_get_dc_power_system_info.sql" />
+    <Build Include="Stored Procedures\usp_get_rectifier_battary_info.sql" />
+    <Build Include="Stored Procedures\usp_get_rectifier_Controller_info.sql" />
+    <Build Include="Stored Procedures\usp_get_rectifier_dg_info.sql" />
+    <Build Include="Stored Procedures\usp_get_rectifier_environment_info.sql" />
+    <Build Include="Stored Procedures\usp_get_rectifier_liion_info.sql" />
+    <Build Include="Stored Procedures\usp_get_rectifier_load_info.sql" />
+    <Build Include="Stored Procedures\usp_get_rectifier_PowerSource_Info.sql" />
+    <Build Include="Stored Procedures\usp_get_rectifier_solar_info.sql" />
+    <Build Include="Stored Procedures\usp_get_rectifier_statistics_info.sql" />
+    <Build Include="Stored Procedures\usp_get_rectifier_system_Info.sql" />
+    <Build Include="Stored Procedures\usp_get_dc_power_system_info_line.sql" />
+    <Build Include="Stored Procedures\Cron_job_getdata_Rectifer.sql" />
+    <Build Include="Stored Procedures\Execution_jobs_cron_Rectifer.sql" />
+    <Build Include="Stored Procedures\cron_job_getdata_vrlabattery_alarm.sql" />
+    <Build Include="Stored Procedures\Execution_jobs_cron_vrlabattery_alarm.sql" />
+    <Build Include="Stored Procedures\cron_job_getdata_wcbmsbattery_alarm.sql" />
+    <Build Include="Stored Procedures\Execution_jobs_cron_wcbmsbattery_alarm.sql" />
+    <Build Include="Stored Procedures\usp_get_runningon_status.sql" />
+    <Build Include="Stored Procedures\usp_get_system_traps_by_filter.sql" />
+    <Build Include="Stored Procedures\usp_get_report_summary_statistics_info.sql" />
+    <Build Include="User Defined Types\tvp_exi_sys_traps_info.sql" />
+    <Build Include="Security\exi_mas.sql" />
+    <Build Include="Security\exi_trans.sql" />
+  </ItemGroup>
+</Project>

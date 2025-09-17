@@ -1,0 +1,28 @@
+﻿CREATE TABLE [exi_trans].[exi_sys_traps_info] (
+    [s_no]                   INT           IDENTITY (1, 1) NOT NULL,
+    [ref_gateway]            INT           NULL,
+    [ref_gateway_code]       VARCHAR (10)  NULL,
+    [ref_controller_id]      INT           NULL,
+    [controller_code]        VARCHAR (15)  NULL,
+    [site_id_name]           VARCHAR (30)  NULL,
+    [alarm_id]               INT           NULL,
+    [alarm_desc]             VARCHAR (150) NULL,
+    [alarm_status]           INT           NULL,
+    [alarm_severity]         INT           NULL,
+    [alarm_datetime]         VARCHAR (30)  NULL,
+    [is_resolved]            INT           CONSTRAINT [DF_exi_sys_traps_info_is_resolved] DEFAULT ((0)) NULL,
+    [received_on]            DATETIME      NULL,
+    [resolved_on]            VARCHAR (30)  NULL,
+    [logged_on]              DATETIME      CONSTRAINT [DF_exi_sys_traps_info_logged_on] DEFAULT (getdate()) NULL,
+    [updated_on]             DATETIME      NULL,
+    [site_id]                INT           NULL,
+    [site_code]              VARCHAR (64)  NULL,
+    [received_on_utc]        DATETIME      NULL,
+    [received_time_resolved] DATETIME      NULL,
+    [reason_to_close]        VARCHAR (60)  NULL,
+    [closed_by_userID]       INT           NULL,
+    [cabin_type]             VARCHAR (10)  NULL,
+    [alert_type]             VARCHAR (15)  NULL,
+    CONSTRAINT [PK_exi_sys_traps_info] PRIMARY KEY CLUSTERED ([s_no] ASC)
+);
+

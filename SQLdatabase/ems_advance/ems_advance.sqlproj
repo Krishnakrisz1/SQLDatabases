@@ -1,0 +1,172 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <Name>ems_advance</Name>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectVersion>4.1</ProjectVersion>
+    <ProjectGuid>{d83443b0-9d97-4547-a63b-18359f9ee593}</ProjectGuid>
+    <DSP>Microsoft.Data.Tools.Schema.Sql.Sql160DatabaseSchemaProvider</DSP>
+    <OutputType>Database</OutputType>
+    <RootPath>
+    </RootPath>
+    <RootNamespace>ems_advance</RootNamespace>
+    <AssemblyName>ems_advance</AssemblyName>
+    <ModelCollation>1033,CI</ModelCollation>
+    <DefaultFileStructure>BySchemaType</DefaultFileStructure>
+    <DeployToDatabase>True</DeployToDatabase>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <TargetLanguage>CS</TargetLanguage>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <SqlServerVerification>False</SqlServerVerification>
+    <IncludeCompositeObjects>True</IncludeCompositeObjects>
+    <TargetDatabaseSet>True</TargetDatabaseSet>
+    <DefaultCollation>Latin1_General_CI_AI</DefaultCollation>
+    <DefaultFilegroup>PRIMARY</DefaultFilegroup>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <OutputPath>bin\Release\</OutputPath>
+    <BuildScriptName>$(MSBuildProjectName).sql</BuildScriptName>
+    <TreatWarningsAsErrors>False</TreatWarningsAsErrors>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <OutputPath>bin\Debug\</OutputPath>
+    <BuildScriptName>$(MSBuildProjectName).sql</BuildScriptName>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">11.0</VisualStudioVersion>
+    <!-- Default to the v11.0 targets path if the targets file for the current VS version is not found -->
+    <SSDTExists Condition="Exists('$(MSBuildExtensionsPath)\Microsoft\VisualStudio\v$(VisualStudioVersion)\SSDT\Microsoft.Data.Tools.Schema.SqlTasks.targets')">True</SSDTExists>
+    <VisualStudioVersion Condition="'$(SSDTExists)' == ''">11.0</VisualStudioVersion>
+  </PropertyGroup>
+  <Import Condition="'$(SQLDBExtensionsRefPath)' != ''" Project="$(SQLDBExtensionsRefPath)\Microsoft.Data.Tools.Schema.SqlTasks.targets" />
+  <Import Condition="'$(SQLDBExtensionsRefPath)' == ''" Project="$(MSBuildExtensionsPath)\Microsoft\VisualStudio\v$(VisualStudioVersion)\SSDT\Microsoft.Data.Tools.Schema.SqlTasks.targets" />
+  <ItemGroup>
+    <Folder Include="Properties" />
+    <Folder Include="Tables\" />
+    <Folder Include="Security\" />
+    <Folder Include="Stored Procedures\" />
+    <Folder Include="User Defined Types\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Build Include="Tables\meter_data_piu.sql" />
+    <Build Include="Tables\meter_data_bb_test.sql" />
+    <Build Include="Tables\tblbattery_set_points_alerts_btm.sql" />
+    <Build Include="Tables\meter_data_heat_ex.sql" />
+    <Build Include="Tables\meter_data_battery_bank.sql" />
+    <Build Include="Tables\pvt.sql" />
+    <Build Include="Tables\tempdgmonth.sql" />
+    <Build Include="Tables\tempgridmonth.sql" />
+    <Build Include="Tables\instant_data_alert.sql" />
+    <Build Include="Tables\meter_data_dc.sql" />
+    <Build Include="Tables\meter_data_battery_bank_bkp.sql" />
+    <Build Include="Tables\meter_data_fuel.sql" />
+    <Build Include="Tables\meter_data_io.sql" />
+    <Build Include="Tables\meter_data_mio.sql" />
+    <Build Include="Tables\meter_data_dg.sql" />
+    <Build Include="Tables\meter_data_BTCharger.sql" />
+    <Build Include="Tables\site_element_controller_info.sql" />
+    <Build Include="Tables\site_element_controller_log.sql" />
+    <Build Include="Tables\meter_data_bb.sql" />
+    <Build Include="Tables\modbus_device_noise_data_log.sql" />
+    <Build Include="Tables\test_attempt.sql" />
+    <Build Include="Security\QARead.sql" />
+    <Build Include="Security\ems_appuser.sql" />
+    <Build Include="Security\ems_login.sql" />
+    <Build Include="Security\RoleMemberships.sql" />
+    <Build Include="Stored Procedures\usp_select_grid_report.sql" />
+    <Build Include="Stored Procedures\Execution_jobs_cron_battery.sql" />
+    <Build Include="Stored Procedures\usp_select_bb_parameterdata.sql" />
+    <Build Include="Stored Procedures\usp_get_aircon_report.sql" />
+    <Build Include="Stored Procedures\Cron_job_getdata_battery.sql" />
+    <Build Include="Stored Procedures\Execution_jobs_cron_battery_vrla.sql" />
+    <Build Include="Stored Procedures\usp_TEST_parameterdata.sql" />
+    <Build Include="Stored Procedures\Cron_job_getdata_battery_vrla.sql" />
+    <Build Include="Stored Procedures\sp_update_gpio_published_attempt.sql" />
+    <Build Include="Stored Procedures\usp_select_genset_report.sql" />
+    <Build Include="Stored Procedures\usp_select_ac_meter_grid_parameterdata.sql" />
+    <Build Include="Stored Procedures\sp_insert_periodic_bb_data_test.sql" />
+    <Build Include="Stored Procedures\usp_select_ac_meter_ gridchartdata.sql" />
+    <Build Include="Stored Procedures\Execution_ARStrip.sql" />
+    <Build Include="Stored Procedures\Execution_jobs_cron.sql" />
+    <Build Include="Stored Procedures\Cron_job_getdata_ac_hex_fcu_io.sql" />
+    <Build Include="Stored Procedures\Execution_jobs_cron_ac_hex_fcu_io.sql" />
+    <Build Include="Stored Procedures\Cron_job_getdateACB_tripdetails.sql" />
+    <Build Include="Stored Procedures\site_relay_status.sql" />
+    <Build Include="Stored Procedures\sp_insert_periodic_dc_data.sql" />
+    <Build Include="Stored Procedures\sp_insert_acmeter_data_piu_data.sql" />
+    <Build Include="Stored Procedures\sp_insert_periodic_dg_data.sql" />
+    <Build Include="Stored Procedures\sp_insert_periodic_eb_data.sql" />
+    <Build Include="Stored Procedures\sp_insert_periodic_fuel_data.sql" />
+    <Build Include="Stored Procedures\sp_insert_periodic_io_data.sql" />
+    <Build Include="Stored Procedures\sp_insert_meter_data_heat_exch.sql" />
+    <Build Include="Stored Procedures\sp_insert_periodic_mio_data.sql" />
+    <Build Include="Stored Procedures\usp_get_trans_site_alert_info.sql" />
+    <Build Include="Stored Procedures\Cron_job_getdata.sql" />
+    <Build Include="Stored Procedures\usp_select_ dgchartdata.sql" />
+    <Build Include="Stored Procedures\usp_select_ gridchartdata.sql" />
+    <Build Include="Stored Procedures\usp_select_ runnigON.sql" />
+    <Build Include="Stored Procedures\usp_select_battery_bank_parameterdata.sql" />
+    <Build Include="Stored Procedures\usp_select_dg_parameterdata.sql" />
+    <Build Include="Stored Procedures\sp_insert_battry_bank_data.sql" />
+    <Build Include="Stored Procedures\usp_select_grid_parameterdata.sql" />
+    <Build Include="Stored Procedures\usp_select_sensor_parameterdata.sql" />
+    <Build Include="Stored Procedures\usp_select_aircon_temp_chart_data.sql" />
+    <Build Include="Stored Procedures\usp_select_Sitegrid_datachart.sql" />
+    <Build Include="Stored Procedures\usp_select_heat_ex_parameterdata.sql" />
+    <Build Include="Stored Procedures\usp_select_fuel_sensor_parameterdata.sql" />
+    <Build Include="Stored Procedures\sp_insert_fualsecoren_data_fual_data.sql" />
+    <Build Include="Stored Procedures\cron_job_MIO_Aircon_Auto_on_off.sql" />
+    <Build Include="Stored Procedures\Cron_job_getdata_Acmeter.sql" />
+    <Build Include="Stored Procedures\Execution_jobs_cron_Acmeetre.sql" />
+    <Build Include="Stored Procedures\usp_select_heat_ex1_parameterdata.sql" />
+    <Build Include="Stored Procedures\sp_insert_BTCharger_data.sql" />
+    <Build Include="Stored Procedures\usp_select_batterycharger_parameterdata.sql" />
+    <Build Include="Stored Procedures\Cron_job_getbatterychargerdata.sql" />
+    <Build Include="Stored Procedures\Execution_jobs_cron_batterycharger.sql" />
+    <Build Include="Stored Procedures\usp_select_io_sensor_parameterdata.sql" />
+    <Build Include="Stored Procedures\Cron_job_get_io_data.sql" />
+    <Build Include="Stored Procedures\Execution_io_jobs_cron.sql" />
+    <Build Include="Stored Procedures\Cron_job_get_fuelsensor_data.sql" />
+    <Build Include="Stored Procedures\Execution_fuelsensor_jobs_cron.sql" />
+    <Build Include="Stored Procedures\Execution_jobs_cron_DGdata.sql" />
+    <Build Include="Stored Procedures\Cron_job_getdata_DGdata.sql" />
+    <Build Include="Stored Procedures\cron_job_IO_Aircon_Auto_on_off.sql" />
+    <Build Include="Stored Procedures\sp_insert_update_site_element_controller_info.sql" />
+    <Build Include="Stored Procedures\sp_get_element_onoff_request.sql" />
+    <Build Include="Stored Procedures\Cron_job_getdata_BACKUP.sql" />
+    <Build Include="Stored Procedures\sp_insert_periodic_mio_data_test.sql" />
+    <Build Include="Stored Procedures\usp_select_DG_report.sql" />
+    <Build Include="Stored Procedures\Cron_job_getdata_Rectifer.sql" />
+    <Build Include="Stored Procedures\Execution_io_ARStrip.sql" />
+    <Build Include="Stored Procedures\usp_select_heat_exchanger_data.sql" />
+    <Build Include="Stored Procedures\cron_job_getdata_grid_voltage_and_pf_alarm.sql" />
+    <Build Include="Stored Procedures\usp_select_li_ion_report.sql" />
+    <Build Include="Stored Procedures\sp_insert_periodic_bb_data.sql" />
+    <Build Include="Stored Procedures\cron_job_aircon_acm_voltage_alarm.sql" />
+    <Build Include="Stored Procedures\Execution_jobs_cron_aircon_acm_voltage_alarm.sql" />
+    <Build Include="Stored Procedures\usp_select_batterybankdata.sql" />
+    <Build Include="Stored Procedures\Execution_jobs_grid_voltage_and_pf_alarm.sql" />
+    <Build Include="Stored Procedures\cron_job_getdata_genset_battery_alarm.sql" />
+    <Build Include="Stored Procedures\Execution_jobs_genset_battery_alarm.sql" />
+    <Build Include="Stored Procedures\Execution_jobs_cron_Rectifer.sql" />
+    <Build Include="Stored Procedures\usp_select_batterybank_parameterdata.sql" />
+    <Build Include="User Defined Types\tv_instant_alert.sql" />
+    <Build Include="Security\trans.sql" />
+  </ItemGroup>
+</Project>

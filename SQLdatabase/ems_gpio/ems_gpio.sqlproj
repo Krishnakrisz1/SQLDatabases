@@ -1,0 +1,123 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <Name>ems_gpio</Name>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectVersion>4.1</ProjectVersion>
+    <ProjectGuid>{3306fd32-d6b0-49b7-ac83-c2b642126b61}</ProjectGuid>
+    <DSP>Microsoft.Data.Tools.Schema.Sql.Sql160DatabaseSchemaProvider</DSP>
+    <OutputType>Database</OutputType>
+    <RootPath>
+    </RootPath>
+    <RootNamespace>ems_gpio</RootNamespace>
+    <AssemblyName>ems_gpio</AssemblyName>
+    <ModelCollation>1033,CI</ModelCollation>
+    <DefaultFileStructure>BySchemaType</DefaultFileStructure>
+    <DeployToDatabase>True</DeployToDatabase>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <TargetLanguage>CS</TargetLanguage>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <SqlServerVerification>False</SqlServerVerification>
+    <IncludeCompositeObjects>True</IncludeCompositeObjects>
+    <TargetDatabaseSet>True</TargetDatabaseSet>
+    <DefaultCollation>Latin1_General_CI_AI</DefaultCollation>
+    <DefaultFilegroup>PRIMARY</DefaultFilegroup>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <OutputPath>bin\Release\</OutputPath>
+    <BuildScriptName>$(MSBuildProjectName).sql</BuildScriptName>
+    <TreatWarningsAsErrors>False</TreatWarningsAsErrors>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <OutputPath>bin\Debug\</OutputPath>
+    <BuildScriptName>$(MSBuildProjectName).sql</BuildScriptName>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">11.0</VisualStudioVersion>
+    <!-- Default to the v11.0 targets path if the targets file for the current VS version is not found -->
+    <SSDTExists Condition="Exists('$(MSBuildExtensionsPath)\Microsoft\VisualStudio\v$(VisualStudioVersion)\SSDT\Microsoft.Data.Tools.Schema.SqlTasks.targets')">True</SSDTExists>
+    <VisualStudioVersion Condition="'$(SSDTExists)' == ''">11.0</VisualStudioVersion>
+  </PropertyGroup>
+  <Import Condition="'$(SQLDBExtensionsRefPath)' != ''" Project="$(SQLDBExtensionsRefPath)\Microsoft.Data.Tools.Schema.SqlTasks.targets" />
+  <Import Condition="'$(SQLDBExtensionsRefPath)' == ''" Project="$(MSBuildExtensionsPath)\Microsoft\VisualStudio\v$(VisualStudioVersion)\SSDT\Microsoft.Data.Tools.Schema.SqlTasks.targets" />
+  <ItemGroup>
+    <Folder Include="Properties" />
+    <Folder Include="Tables\" />
+    <Folder Include="Stored Procedures\" />
+    <Folder Include="User Defined Types\" />
+    <Folder Include="Security\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Build Include="Tables\site_remote_control.sql" />
+    <Build Include="Tables\site_remote_control_log.sql" />
+    <Build Include="Tables\site_remote_control_commands.sql" />
+    <Build Include="Tables\gpio_data_primary.sql" />
+    <Build Include="Tables\gpio_data_secondary.sql" />
+    <Build Include="Tables\site_gpio_control_operate_mode.sql" />
+    <Build Include="Tables\temperature_config.sql" />
+    <Build Include="Tables\test_case1.sql" />
+    <Build Include="Tables\aircon_history.sql" />
+    <Build Include="Tables\edge_control_request_data_log.sql" />
+    <Build Include="Tables\edge_control_request_data.sql" />
+    <Build Include="Tables\site_aircon_history.sql" />
+    <Build Include="Tables\site_aircon_info.sql" />
+    <Build Include="Tables\aircon_cumulative_minutes_log.sql" />
+    <Build Include="Tables\site_cabin_info.sql" />
+    <Build Include="Stored Procedures\sp_insert_gpio_data_primary.sql" />
+    <Build Include="Stored Procedures\sp_insert_gpio_data_secondary.sql" />
+    <Build Include="Stored Procedures\usp_select_gpio_data_primary.sql" />
+    <Build Include="Stored Procedures\usp_select_gpio_data_secondary.sql" />
+    <Build Include="Stored Procedures\usp_select_gpio_primary_chart_data.sql" />
+    <Build Include="Stored Procedures\usp_select_gpio_primary_and_secondary_chart_data.sql" />
+    <Build Include="Stored Procedures\Cron_job_gpio_primary_getdata.sql" />
+    <Build Include="Stored Procedures\Cron_job_gpio_secondary_get_data.sql" />
+    <Build Include="Stored Procedures\Execution_cron_job_gpio_primary.sql" />
+    <Build Include="Stored Procedures\Execution_gpio_primary_ARStrip.sql" />
+    <Build Include="Stored Procedures\Execution_cron_job_gpio_secondary.sql" />
+    <Build Include="Stored Procedures\Execution_gpio_secondary_ARStrip.sql" />
+    <Build Include="Stored Procedures\usp_get_gpio_primary_control_info.sql" />
+    <Build Include="Stored Procedures\usp_get_gpio_secondary_control_info.sql" />
+    <Build Include="Stored Procedures\site_remote_control_relay_status.sql" />
+    <Build Include="Stored Procedures\usp_get_server_control_request_list.sql" />
+    <Build Include="Stored Procedures\sp_update_server_control_request.sql" />
+    <Build Include="Stored Procedures\sp_update_server_control_published_attempt.sql" />
+    <Build Include="Stored Procedures\usp_update_site_remote_control.sql" />
+    <Build Include="Stored Procedures\site_remote_control_auto_manual_update.sql" />
+    <Build Include="Stored Procedures\usp_get_json_aircon_edge_data_update.sql" />
+    <Build Include="Stored Procedures\usp_get_cron_job_aircon_update.sql" />
+    <Build Include="Stored Procedures\Execution_cron_job_aircon_gpio_primary_history_and_alert.sql" />
+    <Build Include="Stored Procedures\Execution_cron_job_aircon_gpio_secondary_history_and_alert.sql" />
+    <Build Include="Stored Procedures\usp_get_edge_control_request_list.sql" />
+    <Build Include="Stored Procedures\sp_update_edge_control_publish_attempt.sql" />
+    <Build Include="Stored Procedures\cron_job_gpio_primary_connection.sql" />
+    <Build Include="Stored Procedures\cron_job_gpio_secondary_connection.sql" />
+    <Build Include="Stored Procedures\sp_update_edge_control_request.sql" />
+    <Build Include="Stored Procedures\Execution_update_cumulative_primary.sql" />
+    <Build Include="Stored Procedures\Execution_update_cumulative_secondary.sql" />
+    <Build Include="Stored Procedures\usp_select_site_remote_control_action.sql" />
+    <Build Include="Stored Procedures\usp_get_gpio_report.sql" />
+    <Build Include="Stored Procedures\usp_get_cron_job_aircon_auto_on_off.sql" />
+    <Build Include="User Defined Types\typ_aircon_map_info.sql" />
+    <Build Include="User Defined Types\typ_aircon_map_config.sql" />
+    <Build Include="User Defined Types\typ_AirconGpio_Primary.sql" />
+    <Build Include="User Defined Types\typ_AirconGpio_Secondary.sql" />
+    <Build Include="Security\mas.sql" />
+    <Build Include="Security\trans.sql" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,25 @@
+﻿CREATE TABLE [mas].[site_aircon_map_info] (
+    [s_no]                        INT           IDENTITY (1, 1) NOT NULL,
+    [ref_site_id]                 INT           NOT NULL,
+    [site_name]                   VARCHAR (100) NULL,
+    [ref_aircon_id]               INT           NOT NULL,
+    [aircon_working_type]         VARCHAR (10)  NULL,
+    [aircon_on_temp]              DECIMAL (20)  NULL,
+    [aircon_off_temp]             DECIMAL (20)  NULL,
+    [delta_on_temp]               DECIMAL (20)  NULL,
+    [delta_off_temp]              DECIMAL (20)  NULL,
+    [total_running_mins]          INT           NULL,
+    [curr_running_mins]           INT           NULL,
+    [updated_on]                  DATETIME      NULL,
+    [created_date]                DATETIME      CONSTRAINT [DF_aircon_map_info_created_date] DEFAULT (getdate()) NULL,
+    [created_by]                  INT           NULL,
+    [updated_by]                  INT           NULL,
+    [Aircon_start_on]             DATETIME      NULL,
+    [Aircon_status]               BIT           NULL,
+    [Aircon_Cyclic_status]        INT           NULL,
+    [is_deleted]                  BIT           NULL,
+    [calculated_running_mins]     INT           NULL,
+    [ref_site_elmt_ctrlr_type_id] INT           NULL,
+    [elmnt_ctrl_type]             VARCHAR (5)   NULL
+);
+

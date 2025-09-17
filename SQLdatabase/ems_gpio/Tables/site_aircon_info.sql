@@ -1,0 +1,26 @@
+﻿CREATE TABLE [mas].[site_aircon_info] (
+    [s_no]                        INT           IDENTITY (1, 1) NOT NULL,
+    [ref_site_id]                 INT           NULL,
+    [site_code]                   NCHAR (10)    NULL,
+    [site_name]                   VARCHAR (100) NULL,
+    [ref_aircon_id]               INT           NULL,
+    [aircon_duration]             INT           NULL,
+    [aircon_condition]            VARCHAR (50)  NULL,
+    [is_deleted]                  INT           NULL,
+    [aircon_status]               VARCHAR (10)  NULL,
+    [cumulative_minutes]          INT           NULL,
+    [running_minutes]             INT           NULL,
+    [start_on]                    DATETIME      NULL,
+    [stop_on]                     DATETIME      NULL,
+    [ref_site_elmt_ctrlr_type_id] INT           NULL,
+    [elmnt_ctrl_type]             VARCHAR (10)  NULL,
+    [created_date]                DATETIME      NULL,
+    [created_by]                  INT           NULL,
+    [updated_date]                DATETIME      NULL,
+    [updated_by]                  INT           NULL,
+    [aircon_mode]                 INT           NULL,
+    [aircon_action]               BIT           NULL,
+    [ac_meter_aircon_status]      BIT           NULL,
+    CONSTRAINT [PK_aircon_config_sno] PRIMARY KEY CLUSTERED ([s_no] ASC)
+);
+
